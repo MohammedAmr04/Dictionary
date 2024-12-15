@@ -22,7 +22,6 @@ obj/
 *.DS_Store
 
 # Ignore Visual Studio-specific files
-.vscode/
 .vs/
 *.sln
 
@@ -39,3 +38,4 @@ Desktop.ini
 # Ignore package manager folders
 node_modules/
 packages/
+config.bat
